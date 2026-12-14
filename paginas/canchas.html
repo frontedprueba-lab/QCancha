@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultá los precios por hora de QCancha y filtrá por fútbol 5, pádel o básquetbol.">
+  <title>Canchas | QCancha</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/canchas.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md container" aria-label="Menú principal">
+      <a class="navbar-brand" href="../index.html">QCancha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="../paginas/canchas.html" aria-current="page">Canchas</a>
+          <a href="../paginas/ingresar.html">Ingresar</a>
+          <a href="../paginas/reservar.html">Reservar</a>
+          <a href="../paginas/mis-reservas.html">Mis reservas</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Canchas</h1>
+    <label for="deporte">Filtrar por deporte</label>
+    <select id="deporte">
+      <option value="">Todos</option>
+      <option value="futbol">Fútbol 5</option>
+      <option value="padel">Pádel</option>
+      <option value="basquetbol">Básquetbol</option>
+    </select>
+    <p id="cantidad" role="status">6 canchas</p>
+    <div id="lista-canchas">
+      <article class="cancha" data-deporte="futbol">
+        <h2>Fútbol Norte</h2>
+        <p>Fútbol 5 · $1000 por hora · Sin techo</p>
+        <a href="reservar.html?cancha=1">Ver formulario de reserva</a>
+      </article>
+      <article class="cancha" data-deporte="futbol">
+        <h2>Fútbol Sur</h2>
+        <p>Fútbol 5 · $1200 por hora · Techada</p>
+        <a href="reservar.html?cancha=2">Ver formulario de reserva</a>
+      </article>
+      <article class="cancha" data-deporte="padel">
+        <h2>Pádel Central</h2>
+        <p>Pádel · $800 por hora · Techada</p>
+        <a href="reservar.html?cancha=3">Ver formulario de reserva</a>
+      </article>
+      <article class="cancha" data-deporte="padel">
+        <h2>Pádel Jardín</h2>
+        <p>Pádel · $700 por hora · Sin techo</p>
+        <a href="reservar.html?cancha=4">Ver formulario de reserva</a>
+      </article>
+      <article class="cancha" data-deporte="basquetbol">
+        <h2>Básquet Principal</h2>
+        <p>Básquetbol · $900 por hora · Techada</p>
+        <a href="reservar.html?cancha=5">Ver formulario de reserva</a>
+      </article>
+      <article class="cancha" data-deporte="basquetbol">
+        <h2>Básquet Abierto</h2>
+        <p>Básquetbol · $600 por hora · Sin techo</p>
+        <a href="reservar.html?cancha=6">Ver formulario de reserva</a>
+      </article>
+    </div>
+  </main>
+  <footer class="container">QCancha · Bella Unión</footer>
+</body>
+</html>

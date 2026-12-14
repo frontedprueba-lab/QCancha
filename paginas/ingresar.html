@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulario de ingreso para clientes de QCancha.">
+  <title>Ingresar | QCancha</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/bootstrap.bundle.min.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md container" aria-label="Menú principal">
+      <a class="navbar-brand" href="../index.html">QCancha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="../paginas/canchas.html">Canchas</a>
+          <a href="../paginas/ingresar.html" aria-current="page">Ingresar</a>
+          <a href="../paginas/reservar.html">Reservar</a>
+          <a href="../paginas/mis-reservas.html">Mis reservas</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Ingresar</h1>
+    <form>
+      <p><label for="usuario">Usuario</label> <input id="usuario" type="text" required></p>
+      <p><label for="clave">Contraseña</label> <input id="clave" type="password" required></p>
+      <button type="button" disabled>Ingresar</button>
+    </form>
+  </main>
+  <footer class="container">QCancha · Bella Unión</footer>
+</body>
+</html>

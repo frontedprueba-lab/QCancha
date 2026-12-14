@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elegí una cancha y un turno de la semana próxima para ver el precio en QCancha.">
+  <title>Reservar | QCancha</title>
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../js/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/reservar.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-md container" aria-label="Menú principal">
+      <a class="navbar-brand" href="../index.html">QCancha</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <div class="navbar-nav">
+          <a href="../index.html">Inicio</a>
+          <a href="../paginas/canchas.html">Canchas</a>
+          <a href="../paginas/ingresar.html">Ingresar</a>
+          <a href="../paginas/reservar.html" aria-current="page">Reservar</a>
+          <a href="../paginas/mis-reservas.html">Mis reservas</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <h1>Reservar</h1>
+    <p>Elegí un turno de la semana próxima para ver el precio. Desde las 19:00 se suma un 20 %.</p>
+    <form>
+      <p>
+        <label for="cancha">Cancha</label>
+        <select id="cancha">
+          <option value="">Elegí una cancha</option>
+          <option value="1" data-precio="1000">Fútbol Norte</option>
+          <option value="2" data-precio="1200">Fútbol Sur</option>
+          <option value="3" data-precio="800">Pádel Central</option>
+          <option value="4" data-precio="700">Pádel Jardín</option>
+          <option value="5" data-precio="900">Básquet Principal</option>
+          <option value="6" data-precio="600">Básquet Abierto</option>
+        </select>
+      </p>
+      <p>
+        <label for="dia">Día</label>
+        <select id="dia">
+          <option value="">Elegí un día</option>
+          <option>Lunes</option>
+          <option>Martes</option>
+          <option>Miércoles</option>
+          <option>Jueves</option>
+          <option>Viernes</option>
+          <option>Sábado</option>
+          <option>Domingo</option>
+        </select>
+      </p>
+      <p>
+        <label for="turno">Turno</label>
+        <select id="turno">
+          <option value="">Elegí un turno</option>
+          <option value="9">09:00</option>
+          <option value="10">10:00</option>
+          <option value="11">11:00</option>
+          <option value="12">12:00</option>
+          <option value="13">13:00</option>
+          <option value="14">14:00</option>
+          <option value="15">15:00</option>
+          <option value="16">16:00</option>
+          <option value="17">17:00</option>
+          <option value="18">18:00</option>
+          <option value="19">19:00</option>
+          <option value="20">20:00</option>
+          <option value="21">21:00</option>
+          <option value="22">22:00</option>
+        </select>
+      </p>
+      <p id="precio" role="status">Precio estimado: —</p>
+      <button type="button" disabled>Confirmar reserva</button>
+    </form>
+  </main>
+  <footer class="container">QCancha · Bella Unión</footer>
+</body>
+</html>

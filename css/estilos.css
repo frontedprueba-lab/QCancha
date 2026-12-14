@@ -1,0 +1,40 @@
+body {
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #eeeeee;
+  margin-bottom: 20px;
+}
+
+.navbar-nav a {
+  padding: 5px;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 16px;
+}
+
+.cancha {
+  border: 1px solid #aaaaaa;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.cancha h2 {
+  font-size: 1.2rem;
+}
+
+input, select {
+  max-width: 100%;
+}
+
+footer {
+  border-top: 1px solid #aaaaaa;
+  margin-top: 24px;
+  padding-top: 8px;
+}
