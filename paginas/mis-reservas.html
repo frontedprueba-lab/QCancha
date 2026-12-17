@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../css/bootstrap.min.css">
   <link rel="stylesheet" href="../css/estilos.css">
   <script src="../js/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/mis-reservas.js" defer></script>
 </head>
 <body>
   <header>
@@ -27,17 +28,10 @@
       </div>
     </nav>
   </header>
-  <main class="container">
-    <h1>Mis reservas</h1>
-    <p>Reserva de ejemplo</p>
-    <ul>
-      <li>Cancha: Fútbol Norte</li>
-      <li>Turno: lunes a las 18:00</li>
-      <li>Precio: $1000</li>
-      <li>Estado: activa</li>
-    </ul>
-    <button type="button" disabled>Cancelar</button>
-  </main>
+ <main class="container">
+  <h1>Mis reservas</h1>
+  <div id="lista-reservas"></div>
+</main>
   <footer class="container">QCancha · Bella Unión</footer>
 </body>
 </html>
